@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function AlertBanner() {
   const alertItem = (
-    <span className="inline-flex items-center gap-2 text-[18.75px] font-semibold leading-7 text-[#FFFB00] px-8 select-none">
+    <span className="inline-flex items-center gap-2 text-[18.25px] font-semibold leading-7 text-[#FFFB00] px-8 select-none">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         className="h-5 w-5 flex-shrink-0"
