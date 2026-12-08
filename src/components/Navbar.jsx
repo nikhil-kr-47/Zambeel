@@ -116,7 +116,7 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
             <span>Affiliate Program</span>
           </button>
 
-          {/* 4. User Avatar (Far Right: 44x44 rounded-full bg-gray-100 text-gray-400) */}
+          {/* 4. User Avatar (Far Right: 48x48 rounded-full bg-gray-100 text-gray-400) */}
           <div className="relative">
             <button
               onClick={() => {
@@ -124,10 +124,10 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
                 setLangMenuOpen(false);
                 setNotifMenuOpen(false);
               }}
-              className="w-11 h-11 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-400 transition-all focus:outline-none focus:ring-2 focus:ring-purple-400 cursor-pointer"
+              className="w-12 h-12 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-400 transition-all focus:outline-none focus:ring-2 focus:ring-purple-400 cursor-pointer"
               aria-label="User Account"
             >
-              <User className="w-6 h-6 text-gray-400 fill-gray-400" />
+              <User className="w-7 h-7 text-gray-400 fill-gray-400" />
             </button>
 
             {profileMenuOpen && (
