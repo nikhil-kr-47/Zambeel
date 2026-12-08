@@ -47,7 +47,7 @@ export default function App() {
           </div>
 
           {/* Page Body: Scrolls independently while AlertBanner & Navbar stay permanently fixed */}
-          <main className="flex-1 p-4 overflow-y-auto bg-white">
+          <main className="flex-1 p-4 overflow-y-auto bg-[#FAFAFA]">
             {activePage === 'get-started' && (
               <GetStartedPage onNavigateToOrders={() => setActivePage('orders')} />
             )}

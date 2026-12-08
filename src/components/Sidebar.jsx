@@ -3,6 +3,7 @@ import {
   Menu,
   ChevronDown,
   Wallet,
+  Ticket,
   X
 } from 'lucide-react';
 import {
@@ -87,6 +88,11 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
       id: 'settings',
       label: 'Stores Integration',
       icon: LinkMdiIcon
+    },
+    {
+      id: 'ticketing',
+      label: 'Ticketing',
+      icon: Ticket
     }
   ];
 
