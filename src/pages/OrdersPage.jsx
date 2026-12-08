@@ -24,6 +24,10 @@ export default function OrdersPage({ currentUser }) {
         return 'AED 95.00';
       case 'user5':
         return 'AED 145.00';
+      case 'user6':
+        return 'AED 126.00';
+      case 'user7':
+        return 'AED 120.00';
       default:
         return 'AED 120.00';
     }

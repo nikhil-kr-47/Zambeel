@@ -27,6 +27,10 @@ export default function DashboardPage({
         return { totalOrders: 7592, deliveredOrders: 5769, deliveredPercent: 74 };
       case 'user5':
         return { totalOrders: 314, deliveredOrders: 279, deliveredPercent: 89 };
+      case 'user6':
+        return { totalOrders: 5613, deliveredOrders: 3985, deliveredPercent: 71 };
+      case 'user7':
+        return { totalOrders: 1556, deliveredOrders: 1135, deliveredPercent: 73 };
       case 'user1':
       default:
         return { totalOrders: 1086, deliveredOrders: 809, deliveredPercent: 75 };

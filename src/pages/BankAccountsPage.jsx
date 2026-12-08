@@ -59,6 +59,24 @@ export default function BankAccountsPage({ currentUser }) {
           connectedSince: 'Connected since 05 Jan 2026',
           currency: 'AED'
         };
+      case 'user6':
+        return {
+          bankName: 'Emirates NBD - Dubai',
+          holderName: 'Tariq Al-Maktoum',
+          code: 'AE61 0260 0012 3456 7890 666',
+          country: 'United Arab Emirates',
+          connectedSince: 'Connected since 12 Feb 2026',
+          currency: 'AED'
+        };
+      case 'user7':
+        return {
+          bankName: 'Mashreq Bank - Dubai',
+          holderName: 'Noura Al-Nuaimi',
+          code: 'AE72 0030 0004 5678 9012 777',
+          country: 'United Arab Emirates',
+          connectedSince: 'Connected since 19 Mar 2026',
+          currency: 'AED'
+        };
       case 'user1':
       default:
         return {

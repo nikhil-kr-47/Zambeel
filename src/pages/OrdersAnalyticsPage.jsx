@@ -101,20 +101,54 @@ export default function OrdersAnalyticsPage({ currentUser, onNavigateToOrders })
       };
     }
 
+    if (store === 'Store 1 UAE' || (!selectedStore && currentUser?.id === 'user6')) {
+      return {
+        totalOrdersCount: 5613,
+        preDispatchTotal: 893,
+        confirmationPending: 90,
+        cancelled: 130,
+        approved: 450,
+        dispatchingInProcess: 223,
+        dispatchedTotal: 4720,
+        shipped: 185,
+        delivered: 3985,
+        undelivered: 380,
+        returnInTransit: 170,
+        returned: 140
+      };
+    }
+
+    if (store === 'Store 2 UAE' || (!selectedStore && currentUser?.id === 'user7')) {
+      return {
+        totalOrdersCount: 1556,
+        preDispatchTotal: 226,
+        confirmationPending: 22,
+        cancelled: 34,
+        approved: 114,
+        dispatchingInProcess: 56,
+        dispatchedTotal: 1330,
+        shipped: 52,
+        delivered: 1135,
+        undelivered: 98,
+        returnInTransit: 45,
+        returned: 38
+      };
+    }
+
     if (store === 'All Stores') {
       return {
-        totalOrdersCount: 12326,
-        preDispatchTotal: 1706,
-        confirmationPending: 169,
-        cancelled: 248,
-        approved: 861,
-        dispatchingInProcess: 428,
-        dispatchedTotal: 10620,
-        shipped: 397,
-        delivered: 9465,
-        undelivered: 527,
-        returnInTransit: 231,
-        returned: 194
+        totalOrdersCount: 19495,
+        preDispatchTotal: 2825,
+        confirmationPending: 281,
+        cancelled: 412,
+        approved: 1425,
+        dispatchingInProcess: 707,
+        dispatchedTotal: 16670,
+        shipped: 634,
+        delivered: 14585,
+        undelivered: 1005,
+        returnInTransit: 446,
+        returned: 372
       };
     }
 
@@ -177,7 +211,7 @@ export default function OrdersAnalyticsPage({ currentUser, onNavigateToOrders })
               onChange={(e) => setSelectedStore(e.target.value)}
               className="w-full appearance-none bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-medium text-gray-800 hover:border-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 pr-9 shadow-2xs cursor-pointer"
             >
-              {['Dubai Trends', 'Riyadh Prime', 'Doha Elite', 'Falcon Express', 'Palm Retail'].map((st) => (
+              {['Dubai Trends', 'Riyadh Prime', 'Doha Elite', 'Falcon Express', 'Palm Retail', 'Store 1 UAE', 'Store 2 UAE'].map((st) => (
                 <option key={st} value={st}>{st}</option>
               ))}
               <option value="All Stores">All Stores</option>
