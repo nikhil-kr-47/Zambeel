@@ -14,17 +14,17 @@ export default function GetStartedPage({ onNavigateToOrders }) {
 
   return (
     <div className="max-w-7xl mx-auto w-full pb-16 animate-in fade-in duration-300">
-      {/* 1. HERO BANNER: from-blue-900 to-purple-900, py-16 (256px height), rounded-[9px] */}
-      <div className="relative w-full bg-gradient-to-r from-blue-900 to-purple-900 text-white py-16 px-4 rounded-[9px] overflow-hidden text-center">
+      {/* 1. HERO BANNER: from-blue-900 to-purple-900, py-20, rounded-[9px] */}
+      <div className="relative w-full bg-gradient-to-r from-blue-900 to-purple-900 text-white py-20 px-6 rounded-[9px] overflow-hidden text-center">
         {/* Translucent circular shape bleeding off top-right corner */}
-        <div className="w-40 h-40 lg:w-52 lg:h-52 bg-white opacity-10 rounded-full absolute top-0 right-0 translate-x-1/3 -translate-y-1/2 pointer-events-none" />
+        <div className="w-44 h-44 lg:w-56 lg:h-56 bg-white opacity-10 rounded-full absolute top-0 right-0 translate-x-1/3 -translate-y-1/2 pointer-events-none" />
 
         <div className="relative z-10 mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold leading-none text-white mb-6">
+          <h1 className="text-4xl md:text-[54px] font-bold leading-tight text-white mb-6">
             Welcome to Zambeel
           </h1>
 
-          <p className="text-base md:text-xl font-normal leading-relaxed max-w-3xl mx-auto text-gray-200">
+          <p className="text-lg md:text-[22px] font-normal leading-relaxed max-w-3xl mx-auto text-gray-200">
             You just focus on the marketing and we will manage everything from product sourcing to customer delivery.
           </p>
         </div>

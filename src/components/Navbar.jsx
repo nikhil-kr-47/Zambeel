@@ -23,19 +23,19 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
 
   return (
     <>
-      <header className="sticky top-0 z-20 bg-white h-20 px-4 flex items-center justify-between shadow-[0px_2px_4px_-1px_rgba(175,182,201,0.2)]">
+      <header className="sticky top-0 z-20 bg-white h-20 sm:h-[84px] px-4 sm:px-5 flex items-center justify-between shadow-[0px_2px_4px_-1px_rgba(175,182,201,0.2)]">
         {/* Center-left: Zambeel Logo centered in space left of right controls */}
         <div className="flex-1 flex items-center justify-center">
           <button
             onClick={() => setActivePage('get-started')}
             className="focus:outline-none transition-transform hover:scale-[1.01] cursor-pointer"
           >
-            <ZambeelLogo className="h-12" />
+            <ZambeelLogo className="h-12 sm:h-[52px]" />
           </button>
         </div>
 
         {/* Right Controls: Language, Notifications, Affiliate Program, User Avatar */}
-        <div className="flex items-center gap-4 ml-auto">
+        <div className="flex items-center gap-4 sm:gap-5 ml-auto">
           {/* 1. Language Selector Pill */}
           <div className="relative">
             <button
@@ -44,9 +44,9 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
                 setNotifMenuOpen(false);
                 setProfileMenuOpen(false);
               }}
-              className="flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#EEF0FF] hover:bg-[#E4E7FF] text-[#4C46E0] text-sm font-semibold transition-all shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
+              className="flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#EEF0FF] hover:bg-[#E4E7FF] text-[#4C46E0] text-[15px] font-semibold transition-all shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
             >
-              <Globe className="w-[18px] h-[18px]" />
+              <Globe className="w-5 h-5" />
               <span>{selectedLang === 'ar' ? 'اللغة' : 'English'}</span>
               <ChevronDown className={`w-4 h-4 text-[#4C46E0] transition-transform ${langMenuOpen ? 'rotate-180' : ''}`} />
             </button>
@@ -79,10 +79,10 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
                 setLangMenuOpen(false);
                 setProfileMenuOpen(false);
               }}
-              className="w-10 h-10 rounded-xl text-gray-600 hover:text-gray-900 hover:bg-gray-100 transition-colors flex items-center justify-center relative cursor-pointer"
+              className="w-11 h-11 rounded-xl text-gray-600 hover:text-gray-900 hover:bg-gray-100 transition-colors flex items-center justify-center relative cursor-pointer"
               aria-label="Notifications"
             >
-              <Bell className="w-[22px] h-[22px] text-gray-600 stroke-[1.8]" />
+              <Bell className="w-6 h-6 text-gray-600 stroke-[1.8]" />
             </button>
 
             {notifMenuOpen && (
@@ -110,13 +110,13 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
               setNotifMenuOpen(false);
               setProfileMenuOpen(false);
             }}
-            className="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-[24px] bg-violet-200/95 hover:bg-violet-200 text-violet-900 border border-violet-400/80 text-sm font-semibold transition-colors shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-[24px] bg-violet-200/95 hover:bg-violet-200 text-violet-900 border border-violet-400/80 text-[15px] font-semibold transition-colors shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
           >
-            <Star className="w-5 h-5 text-violet-900 stroke-[1.8]" />
+            <Star className="w-[22px] h-[22px] text-violet-900 stroke-[1.8]" />
             <span>Affiliate Program</span>
           </button>
 
-          {/* 4. User Avatar (Far Right: 40x40 rounded-full bg-gray-100 text-gray-400) */}
+          {/* 4. User Avatar (Far Right: 44x44 rounded-full bg-gray-100 text-gray-400) */}
           <div className="relative">
             <button
               onClick={() => {
@@ -124,10 +124,10 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
                 setLangMenuOpen(false);
                 setNotifMenuOpen(false);
               }}
-              className="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-400 transition-all focus:outline-none focus:ring-2 focus:ring-purple-400 cursor-pointer"
+              className="w-11 h-11 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-400 transition-all focus:outline-none focus:ring-2 focus:ring-purple-400 cursor-pointer"
               aria-label="User Account"
             >
-              <User className="w-5 h-5 text-gray-400 fill-gray-400" />
+              <User className="w-6 h-6 text-gray-400 fill-gray-400" />
             </button>
 
             {profileMenuOpen && (

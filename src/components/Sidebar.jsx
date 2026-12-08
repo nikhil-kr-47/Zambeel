@@ -106,11 +106,11 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
         />
       )}
 
-      {/* Sidebar Container: 308px wide, slate-900 -> indigo-950 -> purple-900 */}
+      {/* Sidebar Container: 292px wide, slate-900 -> indigo-950 -> purple-900 */}
       <aside
         className={`
           fixed inset-y-0 left-0 z-50
-          ${isCollapsed ? 'w-[76px]' : 'w-[308px]'}
+          ${isCollapsed ? 'w-[76px]' : 'w-[292px]'}
           md:sticky md:top-0 md:h-full md:flex-shrink-0
           bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-900
           text-white flex flex-col justify-between
@@ -191,8 +191,8 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
           )}
         </div>
 
-        {/* Middle Navigation Links: px-4 py-6 space-y-2.5 */}
-        <nav className="flex-1 overflow-y-auto sidebar-scroll px-4 py-6 space-y-2.5 min-h-0">
+        {/* Middle Navigation Links: px-4 py-6 space-y-3.5 */}
+        <nav className="flex-1 overflow-y-auto sidebar-scroll px-4 py-6 space-y-3.5 min-h-0">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = activePage === item.id;
