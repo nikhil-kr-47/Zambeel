@@ -87,7 +87,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <h3 className="font-bold text-[20.5px] leading-snug text-gray-800 mb-3">
               9 countries, One Platform
             </h3>
-            <p className="text-[15.5px] text-gray-600 leading-relaxed font-normal">
+            <p className="text-[14.5px] text-gray-600 leading-relaxed font-normal">
               Operate across UAE, KSA, Qatar, Kuwait, Iraq, Oman, Bahrain, Pakistan and USA from a single platform
             </p>
           </div>
@@ -100,7 +100,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <h3 className="font-bold text-[20.5px] leading-snug text-gray-800 mb-3">
               Dedicated account manager for<br />everyone
             </h3>
-            <p className="text-[15.5px] text-gray-600 leading-relaxed font-normal">
+            <p className="text-[14.5px] text-gray-600 leading-relaxed font-normal">
               Personal support from your own account manager to help you grow
             </p>
           </div>
@@ -113,7 +113,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <h3 className="font-bold text-[20.5px] leading-snug text-gray-800 mb-3">
               80% delivery ratio on COD
             </h3>
-            <p className="text-[15.5px] text-gray-600 leading-relaxed font-normal">
+            <p className="text-[14.5px] text-gray-600 leading-relaxed font-normal">
               Industry-leading delivery success rate for cash on delivery orders
             </p>
           </div>
@@ -126,7 +126,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <h3 className="font-bold text-[20.5px] leading-snug text-gray-800 mb-3">
               Weekly payments guaranteed
             </h3>
-            <p className="text-[15.5px] text-gray-600 leading-relaxed font-normal">
+            <p className="text-[14.5px] text-gray-600 leading-relaxed font-normal">
               Get your profits every week in any bank account around the world
             </p>
           </div>
