@@ -20,11 +20,11 @@ export default function GetStartedPage({ onNavigateToOrders }) {
         <div className="w-44 h-44 lg:w-56 lg:h-56 bg-white opacity-10 rounded-full absolute top-0 right-0 translate-x-1/3 -translate-y-1/2 pointer-events-none" />
 
         <div className="relative z-10 mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight text-white mb-5">
+          <h1 className="text-4xl md:text-[62px] font-bold leading-tight text-white mb-5">
             Welcome to Zambeel
           </h1>
 
-          <p className="text-base md:text-xl font-normal leading-relaxed max-w-3xl mx-auto text-gray-200">
+          <p className="text-lg md:text-[24px] font-normal leading-relaxed max-w-3xl mx-auto text-gray-200">
             You just focus on the marketing and we will manage everything from product sourcing to customer delivery.
           </p>
         </div>
@@ -34,10 +34,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
       <section className="py-16 px-4 bg-white">
         <div className="border border-[#e0e6eb] p-8 rounded-[24px]">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-800 leading-10 mb-4">
+            <h2 className="text-3xl md:text-[42px] font-bold text-gray-800 leading-tight mb-4">
               Select Country Where You Want To Start
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-7">
+            <p className="text-[20px] text-gray-600 max-w-2xl mx-auto leading-7">
               Please select country below to see available services
             </p>
           </div>
@@ -57,7 +57,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
                   />
                 </div>
 
-                <h3 className="text-sm font-semibold text-gray-800 group-hover:text-purple-700 transition-colors leading-5">
+                <h3 className="text-base font-semibold text-gray-800 group-hover:text-purple-700 transition-colors leading-5">
                   {country.name}
                 </h3>
               </button>
@@ -69,10 +69,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
       {/* 3. WHY CHOOSE ZAMBEEL? (4 Feature Cards) */}
       <section className="pb-16 px-4 bg-white">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 tracking-tight mb-4">
+          <h2 className="text-3xl md:text-[42px] font-bold text-gray-800 tracking-tight mb-4">
             Why Choose Zambeel?
           </h2>
-          <p className="text-gray-600 text-lg font-normal max-w-2xl mx-auto">
+          <p className="text-gray-600 text-[20px] font-normal max-w-2xl mx-auto">
             Start your Ecommerce business from Anywhere in the world without business registration
           </p>
         </div>
@@ -84,10 +84,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureGlobeIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-xl text-gray-800 mb-2">
+            <h3 className="font-bold text-[23px] text-gray-800 mb-2">
               9 countries, One Platform
             </h3>
-            <p className="text-sm text-gray-600 leading-relaxed font-normal">
+            <p className="text-base text-gray-600 leading-relaxed font-normal">
               Operate across UAE, KSA, Qatar, Kuwait, Iraq, Oman, Bahrain, Pakistan and USA from a single platform
             </p>
           </div>
@@ -97,10 +97,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureAccountManagerIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" fillTie="#F3F4F6" />
             </div>
-            <h3 className="font-bold text-xl text-gray-800 mb-2">
+            <h3 className="font-bold text-[23px] text-gray-800 mb-2">
               Dedicated account manager for everyone
             </h3>
-            <p className="text-sm text-gray-600 leading-relaxed font-normal">
+            <p className="text-base text-gray-600 leading-relaxed font-normal">
               Personal support from your own account manager to help you grow
             </p>
           </div>
@@ -110,10 +110,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureTruckIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-xl text-gray-800 mb-2">
+            <h3 className="font-bold text-[23px] text-gray-800 mb-2">
               80% delivery ratio on COD
             </h3>
-            <p className="text-sm text-gray-600 leading-relaxed font-normal">
+            <p className="text-base text-gray-600 leading-relaxed font-normal">
               Industry-leading delivery success rate for cash on delivery orders
             </p>
           </div>
@@ -123,10 +123,10 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureCalendarIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-xl text-gray-800 mb-2">
+            <h3 className="font-bold text-[23px] text-gray-800 mb-2">
               Weekly payments guaranteed
             </h3>
-            <p className="text-sm text-gray-600 leading-relaxed font-normal">
+            <p className="text-base text-gray-600 leading-relaxed font-normal">
               Get your profits every week in any bank account around the world
             </p>
           </div>
