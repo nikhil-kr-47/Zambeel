@@ -4,6 +4,7 @@ import {
   ChevronDown,
   Phone,
   MessageCircle,
+  Link2,
   X
 } from 'lucide-react';
 import {
@@ -81,6 +82,11 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
       id: 'bank-accounts',
       label: 'Bank Accounts',
       icon: BankBuildingIcon
+    },
+    {
+      id: 'settings',
+      label: 'Stores Integration',
+      icon: Link2
     }
   ];
 
@@ -94,25 +100,25 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
         />
       )}
 
-      {/* Sidebar Container: #1E1B3A dark navy/indigo, ~264px width */}
+      {/* Sidebar Container: w-72 (288px), slate-900 -> indigo-950 -> purple-900 */}
       <aside
         className={`
           fixed inset-y-0 left-0 z-50
-          ${isCollapsed ? 'w-[76px]' : 'w-[264px]'}
+          ${isCollapsed ? 'w-[76px]' : 'w-72'}
           md:sticky md:top-0 md:h-full md:flex-shrink-0
-          bg-[#1E1B3A]
+          bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-900
           text-white flex flex-col justify-between
           transition-all duration-300 ease-in-out
           ${isOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}
-          shadow-xl md:shadow-none border-r border-white/5
+          shadow-2xl border-r border-white/10 backdrop-blur-sm
         `}
       >
-        {/* Top Control: Hamburger + Segmented Mode Switch Pill */}
-        <div className="px-4 pt-4 pb-3.5 border-b border-white/10">
-          <div className="flex items-center justify-between mb-3.5 px-0.5">
+        {/* Top Control: p-6, border-b border-white/10 */}
+        <div className="p-6 border-b border-white/10">
+          <div className="flex items-center justify-between">
             <button
               onClick={onToggleCollapse}
-              className="p-1.5 rounded-lg text-white/85 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
+              className="p-1 rounded-lg text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
               title={isCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
             >
               <Menu className="w-5 h-5 stroke-[2]" />
@@ -126,15 +132,15 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
             </button>
           </div>
 
-          {/* Segmented Pill: Merchant (active violet gradient) / Agency (inactive dark fill) */}
+          {/* Two separate pill buttons: Merchant & Agency (mt-5 flex gap-2) */}
           {!isCollapsed ? (
-            <div className="grid grid-cols-2 p-1 rounded-xl bg-[#141129] border border-white/10">
+            <div className="mt-5 flex gap-2">
               <button
                 onClick={() => setRoleMode('merchant')}
-                className={`transition-all duration-200 py-2 px-3 rounded-lg text-xs sm:text-[13px] font-semibold text-center cursor-pointer ${
+                className={`flex-1 px-3 py-2 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
                   roleMode === 'merchant'
-                    ? 'bg-gradient-to-r from-[#4C3BCF] to-[#7B5FE0] text-white shadow-sm'
-                    : 'bg-transparent text-gray-400 hover:text-white'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_30px_-10px_rgba(99,102,241,0.7)]'
+                    : 'bg-transparent text-white/70 border-white/15 hover:text-white hover:border-white/30'
                 }`}
               >
                 Merchant
@@ -142,23 +148,23 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
 
               <button
                 onClick={() => setRoleMode('agency')}
-                className={`transition-all duration-200 py-2 px-3 rounded-lg text-xs sm:text-[13px] font-semibold text-center cursor-pointer ${
+                className={`flex-1 px-3 py-2 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
                   roleMode === 'agency'
-                    ? 'bg-gradient-to-r from-[#4C3BCF] to-[#7B5FE0] text-white shadow-sm'
-                    : 'bg-transparent text-gray-400 hover:text-white'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_30px_-10px_rgba(99,102,241,0.7)]'
+                    : 'bg-transparent text-white/70 border-white/15 hover:text-white hover:border-white/30'
                 }`}
               >
                 Agency
               </button>
             </div>
           ) : (
-            <div className="flex flex-col items-center gap-1.5">
+            <div className="mt-4 flex flex-col items-center gap-1.5">
               <button
                 onClick={() => setRoleMode('merchant')}
-                className={`w-10 h-8 rounded-lg font-semibold text-xs flex items-center justify-center transition-all cursor-pointer ${
+                className={`w-10 h-8 rounded-xl font-semibold text-xs flex items-center justify-center transition-all cursor-pointer ${
                   roleMode === 'merchant'
-                    ? 'bg-gradient-to-r from-[#4C3BCF] to-[#7B5FE0] text-white'
-                    : 'bg-[#141129] text-gray-400 hover:text-white'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white'
+                    : 'bg-transparent text-white/70 border border-white/15'
                 }`}
                 title="Merchant"
               >
@@ -166,10 +172,10 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
               </button>
               <button
                 onClick={() => setRoleMode('agency')}
-                className={`w-10 h-8 rounded-lg font-semibold text-xs flex items-center justify-center transition-all cursor-pointer ${
+                className={`w-10 h-8 rounded-xl font-semibold text-xs flex items-center justify-center transition-all cursor-pointer ${
                   roleMode === 'agency'
-                    ? 'bg-gradient-to-r from-[#4C3BCF] to-[#7B5FE0] text-white'
-                    : 'bg-[#141129] text-gray-400 hover:text-white'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white'
+                    : 'bg-transparent text-white/70 border border-white/15'
                 }`}
                 title="Agency"
               >
@@ -179,51 +185,63 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
           )}
         </div>
 
-        {/* Middle Navigation Links */}
-        <div className="flex-1 overflow-y-auto sidebar-scroll px-3.5 space-y-1.5 pt-3.5 pb-4 min-h-0">
+        {/* Middle Navigation Links: px-4 py-6 space-y-1 */}
+        <nav className="flex-1 overflow-y-auto sidebar-scroll px-4 py-6 space-y-1 min-h-0">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = activePage === item.id;
 
             return (
               <div key={item.id} className="relative">
-                <button
-                  onClick={() => {
-                    setActivePage(item.id);
-                    if (item.toggleExpand) item.toggleExpand();
-                    if (window.innerWidth < 768 && !item.hasDropdown) onClose();
-                  }}
-                  className={`
-                    relative flex items-center ${isCollapsed ? 'justify-center px-2 py-3' : 'justify-between px-3.5 py-2.5'} w-full rounded-xl transition-all duration-200 group text-[14px] font-medium cursor-pointer text-left
-                    ${
-                      isActive
-                        ? 'bg-gradient-to-r from-[#4C3BCF] to-[#7B5FE0] text-white font-semibold shadow-sm'
-                        : 'hover:bg-white/5 text-gray-400 hover:text-white'
-                    }
-                  `}
-                  title={isCollapsed ? item.label : undefined}
-                >
-                  <div className={`flex items-center ${isCollapsed ? 'justify-center' : 'gap-3'}`}>
+                <div className="flex items-center gap-1">
+                  <button
+                    onClick={() => {
+                      setActivePage(item.id);
+                      if (item.toggleExpand) item.toggleExpand();
+                      if (window.innerWidth < 768 && !item.hasDropdown) onClose();
+                    }}
+                    className={`
+                      relative flex-1 flex items-center ${isCollapsed ? 'justify-center px-2 py-3.5' : 'gap-3 px-4 py-3.5'} rounded-xl transition-all duration-200 group text-sm cursor-pointer text-left h-[50px]
+                      ${
+                        isActive
+                          ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg shadow-purple-500/30'
+                          : 'hover:bg-white/10 text-white/80 font-normal hover:text-white'
+                      }
+                    `}
+                    title={isCollapsed ? item.label : undefined}
+                  >
+                    {/* Left yellow indicator bar on active item */}
+                    {isActive && (
+                      <span className="absolute left-0 top-2.5 bottom-2.5 w-1 bg-[#FFC727] rounded-r-full" />
+                    )}
+
                     <Icon
                       className={`w-[18px] h-[18px] flex-shrink-0 transition-colors ${
-                        isActive ? 'text-white' : 'text-gray-400 group-hover:text-white'
+                        isActive ? 'text-white' : 'text-white/80 group-hover:text-white'
                       }`}
                     />
                     {!isCollapsed && (
-                      <span className="leading-snug truncate">
+                      <span className="truncate">
                         {item.label}
                       </span>
                     )}
-                  </div>
+                  </button>
 
                   {!isCollapsed && item.hasDropdown && (
-                    <ChevronDown
-                      className={`w-4 h-4 flex-shrink-0 transition-transform ml-1 ${
-                        isActive ? 'text-white/90' : 'text-gray-400'
-                      } ${item.expanded ? 'rotate-180' : ''}`}
-                    />
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        item.toggleExpand();
+                      }}
+                      className="p-2 rounded-lg text-white/75 hover:text-white hover:bg-white/10 transition-colors cursor-pointer flex-shrink-0"
+                      aria-label={`Toggle ${item.label} submenu`}
+                    >
+                      <ChevronDown
+                        className={`w-4 h-4 transition-transform ${item.expanded ? 'rotate-180' : ''}`}
+                      />
+                    </button>
                   )}
-                </button>
+                </div>
 
                 {/* Sub-items when expanded */}
                 {!isCollapsed && item.hasDropdown && item.expanded && item.children && (
@@ -235,7 +253,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                           setActivePage(child.target || item.id);
                           if (window.innerWidth < 768) onClose();
                         }}
-                        className="w-full text-left py-1.5 px-2.5 rounded-lg text-xs font-medium text-gray-400 hover:text-white hover:bg-white/5 transition-colors cursor-pointer"
+                        className="w-full text-left py-1.5 px-2.5 rounded-lg text-xs font-medium text-white/70 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
                       >
                         {child.label}
                       </button>
@@ -245,18 +263,18 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
               </div>
             );
           })}
-        </div>
+        </nav>
 
-        {/* Sticky Bottom WhatsApp Support Widget */}
-        <div className="p-3.5 pt-2.5 border-t border-white/10 bg-[#1E1B3A]">
+        {/* Bottom WhatsApp Support Widget: p-4 border-t border-white/10 */}
+        <div className="p-4 border-t border-white/10">
           {!isCollapsed ? (
-            <div className="bg-[#27234B] border border-white/10 rounded-xl p-3 shadow-sm">
-              <div className="flex items-center gap-2.5 mb-2.5">
-                <div className="w-8 h-8 rounded-full bg-[#25D366] flex items-center justify-center text-white shadow-sm flex-shrink-0">
-                  <MessageCircle className="w-4 h-4 fill-white text-white" />
+            <div className="p-4 rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/20 to-teal-500/20 backdrop-blur-sm">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm flex-shrink-0">
+                  <MessageCircle className="w-5 h-5 text-white" />
                 </div>
-                <span className="text-xs font-semibold text-white leading-tight">
-                  Zambeel WhatsApp Support
+                <span className="text-sm font-semibold text-white leading-tight">
+                  Zambeel Whatsapp Support
                 </span>
               </div>
 
@@ -264,9 +282,9 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                 href="https://wa.me/971568472271"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white py-2 px-3 rounded-full text-xs font-semibold flex items-center justify-center gap-1.5 transition-all shadow-sm active:scale-[0.98]"
+                className="w-full bg-emerald-500 hover:bg-emerald-600 text-white p-2.5 rounded-[24px] text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm active:scale-[0.98]"
               >
-                <Phone className="w-3.5 h-3.5 fill-white" />
+                <Phone className="w-3.5 h-3.5" />
                 <span>Chat with Us</span>
               </a>
             </div>
@@ -275,10 +293,10 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
               href="https://wa.me/971568472271"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 mx-auto rounded-full bg-[#25D366] flex items-center justify-center text-white shadow-sm hover:scale-105 transition-transform"
+              className="w-10 h-10 mx-auto rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm hover:scale-105 transition-transform"
               title="Zambeel WhatsApp Support"
             >
-              <Phone className="w-4 h-4 fill-white" />
+              <Phone className="w-4 h-4" />
             </a>
           )}
         </div>

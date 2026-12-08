@@ -19,8 +19,8 @@ export default function App() {
 
   return (
     <div className="h-screen flex flex-col bg-white overflow-hidden font-sans select-none">
-      {/* 1. TOP FIXED BAR: Red Alert Ticker Strip */}
-      <div className="flex-shrink-0 z-40 bg-[#E8372B]">
+      {/* 1. TOP FIXED BAR: Red-Orange Ticker Alert Banner (70px, #FF2600 bg, #FFFB00 text) */}
+      <div className="flex-shrink-0 z-40 bg-[#FF2600]">
         <AlertBanner />
       </div>
 
@@ -47,7 +47,7 @@ export default function App() {
           </div>
 
           {/* Page Body: Scrolls independently while AlertBanner & Navbar stay permanently fixed */}
-          <main className="flex-1 p-4 md:p-8 overflow-y-auto">
+          <main className="flex-1 p-4 overflow-y-auto bg-white">
             {activePage === 'get-started' && (
               <GetStartedPage onNavigateToOrders={() => setActivePage('orders')} />
             )}
