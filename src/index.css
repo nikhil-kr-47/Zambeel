@@ -19,10 +19,6 @@
 }
 
 @layer base {
-  html {
-    font-size: 16.5px;
-  }
-
   html, body {
     @apply font-sans bg-[#FAFAFA] text-slate-800 antialiased font-normal text-sm;
     margin: 0;

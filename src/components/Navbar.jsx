@@ -44,7 +44,7 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
                 setNotifMenuOpen(false);
                 setProfileMenuOpen(false);
               }}
-              className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#EEF0FF] hover:bg-[#E4E7FF] text-[#4C46E0] text-[14.25px] font-semibold transition-all shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
+              className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#EEF0FF] hover:bg-[#E4E7FF] text-[#4C46E0] text-sm font-semibold transition-all shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
             >
               <Globe className="w-5 h-5" />
               <span>{selectedLang === 'ar' ? 'اللغة' : 'English'}</span>
@@ -110,7 +110,7 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
               setNotifMenuOpen(false);
               setProfileMenuOpen(false);
             }}
-            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-[24px] bg-violet-200/95 hover:bg-violet-200 text-violet-900 border border-violet-400/80 text-[14.25px] font-semibold transition-colors shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-[24px] bg-violet-200/95 hover:bg-violet-200 text-violet-900 border border-violet-400/80 text-sm font-semibold transition-colors shadow-[0_6px_24.2px_-10px_rgba(41,52,61,0.22)] cursor-pointer"
           >
             <Star className="w-[22px] h-[22px] text-violet-900 stroke-[1.8]" />
             <span>Affiliate Program</span>
