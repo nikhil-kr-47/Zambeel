@@ -24,8 +24,7 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Hetrixo', 'Plus Jakarta Sans', 'Tajawal', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        hetrixo: ['Hetrixo', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        sans: ['Manrope', 'system-ui', 'serif'],
       }
     },
   },

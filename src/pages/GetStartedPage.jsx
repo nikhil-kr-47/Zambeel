@@ -13,7 +13,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
   const [selectedCountry, setSelectedCountry] = useState(null);
 
   return (
-    <div className="w-full pb-16 animate-in fade-in duration-300">
+    <div className="max-w-7xl mx-auto w-full pb-16 animate-in fade-in duration-300">
       {/* 1. HERO BANNER: from-blue-900 to-purple-900, py-16 (256px height), rounded-[9px] */}
       <div className="relative w-full bg-gradient-to-r from-blue-900 to-purple-900 text-white py-16 px-4 rounded-[9px] overflow-hidden text-center">
         {/* Translucent circular shape bleeding off top-right corner */}

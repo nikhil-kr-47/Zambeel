@@ -23,7 +23,7 @@
     @apply font-sans bg-[#FAFAFA] text-slate-800 antialiased font-normal text-sm;
     margin: 0;
     padding: 0;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, serif;
+    font-family: 'Manrope', system-ui, serif;
   }
 }
 
