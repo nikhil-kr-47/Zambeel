@@ -101,7 +101,7 @@ export default function OrdersAnalyticsPage({ currentUser, onNavigateToOrders })
       };
     }
 
-    if (store === 'Store 1 UAE' || (!selectedStore && currentUser?.id === 'user6')) {
+    if (store === 'Al-Noor Luxe' || (!selectedStore && currentUser?.id === 'user6')) {
       return {
         totalOrdersCount: 5613,
         preDispatchTotal: 893,
@@ -118,7 +118,7 @@ export default function OrdersAnalyticsPage({ currentUser, onNavigateToOrders })
       };
     }
 
-    if (store === 'Store 2 UAE' || (!selectedStore && currentUser?.id === 'user7')) {
+    if (store === 'Emirates Glow' || (!selectedStore && currentUser?.id === 'user7')) {
       return {
         totalOrdersCount: 1556,
         preDispatchTotal: 226,
@@ -211,7 +211,7 @@ export default function OrdersAnalyticsPage({ currentUser, onNavigateToOrders })
               onChange={(e) => setSelectedStore(e.target.value)}
               className="w-full appearance-none bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-medium text-gray-800 hover:border-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 pr-9 shadow-2xs cursor-pointer"
             >
-              {['Dubai Trends', 'Riyadh Prime', 'Doha Elite', 'Falcon Express', 'Palm Retail', 'Store 1 UAE', 'Store 2 UAE'].map((st) => (
+              {['Dubai Trends', 'Riyadh Prime', 'Doha Elite', 'Falcon Express', 'Palm Retail', 'Al-Noor Luxe', 'Emirates Glow'].map((st) => (
                 <option key={st} value={st}>{st}</option>
               ))}
               <option value="All Stores">All Stores</option>
