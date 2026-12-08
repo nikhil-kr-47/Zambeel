@@ -3,7 +3,9 @@ import {
   Menu,
   ChevronDown,
   Phone,
-  MessageCircle,
+  LifeBuoy,
+  Wallet,
+  CreditCard,
   Link2,
   X
 } from 'lucide-react';
@@ -12,9 +14,7 @@ import {
   HomeIcon,
   OrdersBoxIcon,
   AnalyticsBarsIcon,
-  CrownIcon,
-  InvoiceTicketIcon,
-  BankBuildingIcon
+  CrownIcon
 } from './ZambeelIcons';
 
 export default function Sidebar({ isOpen, onClose, activePage, setActivePage, isCollapsed, onToggleCollapse }) {
@@ -68,7 +68,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
     {
       id: 'my-invoices',
       label: 'Ledger and Invoices',
-      icon: InvoiceTicketIcon,
+      icon: Wallet,
       hasDropdown: true,
       expanded: ledgerExpanded,
       toggleExpand: () => setLedgerExpanded(!ledgerExpanded),
@@ -81,7 +81,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
     {
       id: 'bank-accounts',
       label: 'Bank Accounts',
-      icon: BankBuildingIcon
+      icon: CreditCard
     },
     {
       id: 'settings',
@@ -266,7 +266,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
             <div className="p-4 rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/20 to-teal-500/20 backdrop-blur-sm">
               <div className="flex items-center gap-3 mb-3">
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm flex-shrink-0">
-                  <MessageCircle className="w-5 h-5 text-white" />
+                  <LifeBuoy className="w-5 h-5 text-white" />
                 </div>
                 <span className="text-sm font-semibold text-white leading-tight">
                   Zambeel Whatsapp Support

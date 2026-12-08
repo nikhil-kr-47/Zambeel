@@ -2,11 +2,8 @@ import React from 'react';
 
 // Exact icons matching Zambeel Portal
 export const RocketIcon = ({ className = "w-5 h-5" }) => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
-    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
-    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
-    <path d="M9 12H4s.55-3.03 2-4.5c1.45-1.47 4.5-2 4.5-2"/>
-    <path d="M12 15v5s3.03-.55 4.5-2c1.47-1.45 2-4.5 2-4.5"/>
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
+    <path d="M13.13 22.19l-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27l-2.77 6.1zM5.64 12.5l-3.83-1.63 6.1-2.77c-.91 1.36-1.69 2.83-2.27 4.4zm14.95-9.09c.34 3.55-.81 7.64-3.68 10.51-1.92 1.92-4.36 3.24-6.97 3.85l-3.71-3.71c.61-2.61 1.93-5.05 3.85-6.97 2.87-2.87 6.96-4.02 10.51-3.68zM14.5 11a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm-8.6 7.52c.78-.78 2.05-.78 2.83 0 .78.78.78 2.05 0 2.83-.78.78-3.83 1.17-3.83 1.17s.39-3.05 1-4z" />
   </svg>
 );
 

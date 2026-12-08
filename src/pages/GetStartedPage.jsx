@@ -53,7 +53,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
                 <div className="mb-2 flex items-center justify-center h-24">
                   <FlagIcon
                     country={country.id}
-                    className="w-[84px] h-[58px] rounded-lg overflow-hidden shadow-2xs group-hover:scale-105 transition-transform duration-200"
+                    className="w-[84px] h-[58px] rounded-lg overflow-hidden border border-gray-100 shadow-2xs group-hover:scale-105 transition-transform duration-200"
                   />
                 </div>
 
