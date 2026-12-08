@@ -23,12 +23,9 @@ export default function Navbar({ currentUser, onSelectUser, setActivePage }) {
 
   return (
     <>
-      <header className="sticky top-0 z-20 bg-white h-20 px-4 flex items-center justify-between relative shadow-[0px_2px_4px_-1px_rgba(175,182,201,0.2)]">
-        {/* Left spacer so center stays perfectly balanced */}
-        <div className="w-10"></div>
-
-        {/* Center: Zambeel Logo (152px x 48px) */}
-        <div className="absolute left-1/2 -translate-x-1/2 flex items-center justify-center">
+      <header className="sticky top-0 z-20 bg-white h-20 px-4 flex items-center justify-between shadow-[0px_2px_4px_-1px_rgba(175,182,201,0.2)]">
+        {/* Center-left: Zambeel Logo centered in space left of right controls */}
+        <div className="flex-1 flex items-center justify-center">
           <button
             onClick={() => setActivePage('get-started')}
             className="focus:outline-none transition-transform hover:scale-[1.01] cursor-pointer"

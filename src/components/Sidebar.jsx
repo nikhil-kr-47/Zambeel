@@ -143,9 +143,9 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
             <div className="mt-5 flex gap-2">
               <button
                 onClick={() => setRoleMode('merchant')}
-                className={`flex-1 px-3 py-2 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
+                className={`flex-1 px-3 py-2.5 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
                   roleMode === 'merchant'
-                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_30px_-10px_rgba(99,102,241,0.7)]'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_28px_-4px_rgba(139,92,246,0.7)]'
                     : 'bg-transparent text-white/70 border-white/15 hover:text-white hover:border-white/30'
                 }`}
               >
@@ -154,9 +154,9 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
 
               <button
                 onClick={() => setRoleMode('agency')}
-                className={`flex-1 px-3 py-2 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
+                className={`flex-1 px-3 py-2.5 rounded-xl text-sm font-semibold text-center transition-all cursor-pointer border ${
                   roleMode === 'agency'
-                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_30px_-10px_rgba(99,102,241,0.7)]'
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-[0_10px_28px_-4px_rgba(139,92,246,0.7)]'
                     : 'bg-transparent text-white/70 border-white/15 hover:text-white hover:border-white/30'
                 }`}
               >
@@ -207,11 +207,11 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                       if (window.innerWidth < 768 && !item.hasDropdown) onClose();
                     }}
                     className={`
-                      relative flex-1 flex items-center ${isCollapsed ? 'justify-center px-2 py-3.5' : 'gap-3 px-4 py-3.5'} rounded-xl transition-all duration-200 group text-sm cursor-pointer text-left h-[50px]
+                      relative flex-1 flex items-center ${isCollapsed ? 'justify-center px-2 py-3.5' : 'gap-3 px-4 py-3.5'} rounded-xl transition-all duration-200 group text-[15px] cursor-pointer text-left h-[50px]
                       ${
                         isActive
-                          ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg shadow-purple-500/30'
-                          : 'hover:bg-white/10 text-white/80 font-normal hover:text-white'
+                          ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-[0_10px_28px_-4px_rgba(147,51,234,0.55)]'
+                          : 'hover:bg-white/10 text-white/85 font-medium hover:text-white'
                       }
                     `}
                     title={isCollapsed ? item.label : undefined}
