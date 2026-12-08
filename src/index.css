@@ -20,10 +20,10 @@
 
 @layer base {
   html, body {
-    @apply font-sans bg-[#F8F9FD] text-slate-800 antialiased font-normal;
+    @apply font-sans bg-white text-slate-800 antialiased font-normal;
     margin: 0;
     padding: 0;
-    font-family: 'Hetrixo', 'Plus Jakarta Sans', 'Tajawal', system-ui, -apple-system, sans-serif;
+    font-family: 'Inter', 'Poppins', 'Tajawal', system-ui, -apple-system, sans-serif;
   }
 }
 

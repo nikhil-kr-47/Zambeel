@@ -46,12 +46,11 @@ export const CrownIcon = ({ className = "w-5 h-5" }) => (
 );
 
 export const InvoiceTicketIcon = ({ className = "w-5 h-5" }) => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
-    <rect x="3" y="4" width="18" height="16" rx="2" strokeWidth="2"/>
-    <path d="M12 8v8"/>
-    <path d="M9.5 10a2.5 2.5 0 0 1 5 0c0 1.5-1.5 2-2.5 2s-2.5.5-2.5 2a2.5 2.5 0 0 0 5 0"/>
-    <path d="M3 10a2 2 0 0 1 0 4"/>
-    <path d="M21 10a2 2 0 0 0 0 4"/>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <circle cx="9.5" cy="9.5" r="6" />
+    <path d="M14.5 9.5a6 6 0 1 1-5 5.91" />
+    <path d="M9.5 7v5" />
+    <path d="M8 8.5h3" />
   </svg>
 );
 

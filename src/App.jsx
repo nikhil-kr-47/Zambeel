@@ -18,9 +18,9 @@ export default function App() {
   const [currentUser, setCurrentUser] = useState(USERS[0]);
 
   return (
-    <div className="h-screen flex flex-col bg-[#F8F9FD] overflow-hidden font-sans select-none">
-      {/* 1. TOP FIXED BAR: Yellow Ticker Alert Banner (Full solid yellow across entire height) */}
-      <div className="flex-shrink-0 z-40 bg-[#FFFF00]">
+    <div className="h-screen flex flex-col bg-white overflow-hidden font-sans select-none">
+      {/* 1. TOP FIXED BAR: Red Alert Ticker Strip */}
+      <div className="flex-shrink-0 z-40 bg-[#E8372B]">
         <AlertBanner />
       </div>
 
