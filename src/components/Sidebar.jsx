@@ -210,11 +210,6 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                     `}
                     title={isCollapsed ? item.label : undefined}
                   >
-                    {/* Left yellow indicator bar on active item */}
-                    {isActive && (
-                      <span className="absolute left-0 top-2.5 bottom-2.5 w-1 bg-[#FFC727] rounded-r-full" />
-                    )}
-
                     <Icon
                       className={`w-[18px] h-[18px] flex-shrink-0 transition-colors ${
                         isActive ? 'text-white' : 'text-white/80 group-hover:text-white'
