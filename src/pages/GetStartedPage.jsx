@@ -84,7 +84,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureGlobeIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-lg leading-snug tracking-tight text-gray-800 mb-3">
+            <h3 className="font-bold text-[19.5px] leading-snug text-gray-800 mb-3">
               9 countries, One Platform
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed font-normal">
@@ -97,8 +97,8 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureAccountManagerIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" fillTie="#F3F4F6" />
             </div>
-            <h3 className="font-bold text-lg leading-snug tracking-tight text-gray-800 mb-3">
-              Dedicated account<br />manager for everyone
+            <h3 className="font-bold text-[19.5px] leading-snug text-gray-800 mb-3">
+              Dedicated account manager for everyone
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed font-normal">
               Personal support from your own account manager to help you grow
@@ -110,7 +110,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureTruckIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-lg leading-snug tracking-tight text-gray-800 mb-3">
+            <h3 className="font-bold text-[19.5px] leading-snug text-gray-800 mb-3">
               80% delivery ratio on COD
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed font-normal">
@@ -123,7 +123,7 @@ export default function GetStartedPage({ onNavigateToOrders }) {
             <div className="w-20 h-20 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4 group-hover:bg-[#635BFF] group-hover:scale-110 transition-all duration-300">
               <FeatureCalendarIcon className="w-[70px] h-[70px] text-[#635BFF] group-hover:text-white transition-colors duration-300" />
             </div>
-            <h3 className="font-bold text-lg leading-snug tracking-tight text-gray-800 mb-3">
+            <h3 className="font-bold text-[19.5px] leading-snug text-gray-800 mb-3">
               Weekly payments guaranteed
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed font-normal">
