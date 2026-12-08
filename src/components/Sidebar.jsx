@@ -2,11 +2,7 @@ import React, { useState } from 'react';
 import {
   Menu,
   ChevronDown,
-  Phone,
-  LifeBuoy,
   Wallet,
-  CreditCard,
-  Link2,
   X
 } from 'lucide-react';
 import {
@@ -14,7 +10,11 @@ import {
   HomeIcon,
   OrdersBoxIcon,
   AnalyticsBarsIcon,
-  CrownIcon
+  CrownIcon,
+  CreditCardTablerIcon,
+  LinkMdiIcon,
+  SupportLifeBuoyIcon,
+  PhoneSolidIcon
 } from './ZambeelIcons';
 
 export default function Sidebar({ isOpen, onClose, activePage, setActivePage, isCollapsed, onToggleCollapse }) {
@@ -81,12 +81,12 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
     {
       id: 'bank-accounts',
       label: 'Bank Accounts',
-      icon: CreditCard
+      icon: CreditCardTablerIcon
     },
     {
       id: 'settings',
       label: 'Stores Integration',
-      icon: Link2
+      icon: LinkMdiIcon
     }
   ];
 
@@ -265,8 +265,8 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
           {!isCollapsed ? (
             <div className="p-4 rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/20 to-teal-500/20 backdrop-blur-sm">
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm flex-shrink-0">
-                  <LifeBuoy className="w-5 h-5 text-white" />
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg flex-shrink-0">
+                  <SupportLifeBuoyIcon className="w-5 h-5 text-white" />
                 </div>
                 <span className="text-sm font-semibold text-white leading-tight">
                   Zambeel Whatsapp Support
@@ -277,9 +277,9 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                 href="https://wa.me/971568472271"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-emerald-500 hover:bg-emerald-600 text-white p-2.5 rounded-[24px] text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm active:scale-[0.98]"
+                className="w-full bg-emerald-500 hover:bg-emerald-400 text-white p-2.5 rounded-[24px] text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm active:scale-[0.98]"
               >
-                <Phone className="w-3.5 h-3.5" />
+                <PhoneSolidIcon className="w-4 h-4" />
                 <span>Chat with Us</span>
               </a>
             </div>
@@ -291,7 +291,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
               className="w-10 h-10 mx-auto rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-sm hover:scale-105 transition-transform"
               title="Zambeel WhatsApp Support"
             >
-              <Phone className="w-4 h-4" />
+              <PhoneSolidIcon className="w-4 h-4" />
             </a>
           )}
         </div>
