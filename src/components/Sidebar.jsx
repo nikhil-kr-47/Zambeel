@@ -207,7 +207,7 @@ export default function Sidebar({ isOpen, onClose, activePage, setActivePage, is
                       if (window.innerWidth < 768 && !item.hasDropdown) onClose();
                     }}
                     className={`
-                      relative flex-1 flex items-center ${isCollapsed ? 'justify-center px-2 py-3.5' : 'gap-3 px-4 py-3.5'} rounded-xl transition-all duration-200 group text-sm cursor-pointer text-left h-[50px]
+                      relative flex-1 flex items-center ${isCollapsed ? 'justify-center px-2 py-3.5' : 'gap-3 px-4 py-3.5'} rounded-xl transition-all duration-200 group text-[15px] cursor-pointer text-left h-[50px]
                       ${
                         isActive
                           ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-[0_10px_28px_-4px_rgba(147,51,234,0.55)]'
